@@ -1,0 +1,1 @@
+# kernel-exynos9610
